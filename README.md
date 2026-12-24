@@ -51,3 +51,4 @@ See [`artifacts/ai-workflow.md`](artifacts/ai-workflow.md).
   ness — regression detection the keyword checks can't do.
 - Put it in **GitHub Actions** (nightly + on PR), gate release on the 4 required behaviours, publish
   the HTML report as an artifact.
+
