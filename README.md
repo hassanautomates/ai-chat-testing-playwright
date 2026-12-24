@@ -15,7 +15,6 @@ npm run test:headed                 # optional: watch the browser drive the site
 npm run report                      # opens the generated HTML report
 ```
 The suite hits the live site (no server to boot). A full run is ~1 minute (serial by design).
-A committed report is at `artifacts/report/index.html`.
 
 ## Test strategy (TL;DR)
 - **Covered (8):** pills render on load · click "What is Permission" → valid answer (Part 2) ·
